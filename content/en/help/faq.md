@@ -21,7 +21,7 @@ icon: material/frequently-asked-questions
     Free. Only [Premium](../account/premium.md) — cosmetics — is paid.
 
 ??? question "Can I own several servers?"
-    No, one person — one server. You can be a member of several.
+    Yes, as many as you like: connect each new one on [a-faction.xyz](https://a-faction.xyz) the same way as the first, and it appears in the server switcher.
 
 ??? question "How do I copy settings from another server?"
     Presets → Settings → export and apply. [Details](../settings/presets.md).
