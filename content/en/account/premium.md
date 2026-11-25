@@ -14,7 +14,7 @@ icon: material/crown-outline
 
 - 6 themes with animated backgrounds: Sakura, Neon, Rainbow, Gold, Aurora, Galaxy;
 - a nickname colour or gradient;
-- a nickname font — eight options, from pixel to handwritten;
+- a nickname font — thirteen options, from pixel to handwritten;
 - avatar frame and glow;
 - an avatar badge, a title under the nickname;
 - profile effects;
