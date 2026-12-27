@@ -12,7 +12,7 @@ icon: material/crown-outline
 
 ## Что даёт
 
-- 6 тем с анимированным фоном: Sakura, Neon, Rainbow, Gold, Aurora, Galaxy;
+- 16 тем оформления: Sakura, Neon, Rainbow, Gold, Aurora, Galaxy, Cherry, Glacier, Pistachio, Lavender, Aqua, Ruby, Desert, Cyan, Olive, Peach;
 - цвет или градиент ника;
 - шрифт ника — тринадцать вариантов, от пиксельного до рукописного;
 - рамка и свечение аватара;

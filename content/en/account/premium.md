@@ -12,7 +12,7 @@ icon: material/crown-outline
 
 ## What you get
 
-- 6 themes with animated backgrounds: Sakura, Neon, Rainbow, Gold, Aurora, Galaxy;
+- 16 themes: Sakura, Neon, Rainbow, Gold, Aurora, Galaxy, Cherry, Glacier, Pistachio, Lavender, Aqua, Ruby, Desert, Cyan, Olive, Peach;
 - a nickname colour or gradient;
 - a nickname font — thirteen options, from pixel to handwritten;
 - avatar frame and glow;
