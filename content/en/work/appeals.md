@@ -38,7 +38,7 @@ Pending  →  Task issued  →  Under review  →  Approved / Rejected
 
 ## Appeals in Discord { #discord }
 
-With sync turned on ([Settings → Reprimands → Synchronisation](../settings/reprimands.md#sync)):
+With sync turned on ([Settings → Reprimands → Discord link](../settings/reprimands.md#sync)):
 
 - the forum has a thread with rules and a **"Submit a request"** button;
 - for each request the bot creates a thread with **"Issue a task"**, **"Submit evidence"**, **"Approve"**, **"Reject"** buttons;

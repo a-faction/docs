@@ -7,7 +7,7 @@ icon: material/table-cog
 <p class="af-lead" markdown>Decide what leaders see in the roster: which columns, what they're called, and in what order.</p>
 
 !!! abstract "In short"
-    - **Where:** Site settings → Table.
+    - **Where:** Site settings → Members.
 
 - The switch turns a column on or off.
 - **"Rename"** — your own column name.

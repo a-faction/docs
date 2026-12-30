@@ -7,8 +7,9 @@ icon: material/crown-outline
 <p class="af-lead" markdown>Stand out: a vivid nickname, an avatar frame, animated themes. Premium is purely cosmetic — it doesn't touch permissions.</p>
 
 !!! abstract "In short"
-    - **Duration:** 30 days, ends by itself.
-    - **Payment and setup:** Settings → Appearance → Premium block.
+    - **Duration:** 30, 90 or 365 days. A new term is added to the current one.
+    - **Payment:** Telegram Stars or USDT (TRC20) on the Premium page. You can gift it to another member.
+    - **Setup:** Settings → Appearance.
 
 ## What you get
 

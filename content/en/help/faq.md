@@ -26,7 +26,10 @@ icon: material/frequently-asked-questions
 ??? question "How do I copy settings from another server?"
     Presets → Settings → export and apply. [Details](../settings/presets.md).
 
-??? question "How do I transfer, freeze or delete a server?"
+??? question "How do I transfer or rename a server?"
+    The owner does it: Site settings → [Overview](../settings/overview.md).
+
+??? question "How do I freeze or delete a server?"
     Through [support](support.md) — the platform admins do it.
 
 ## Sign-in and access

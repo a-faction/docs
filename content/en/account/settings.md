@@ -14,10 +14,11 @@ Discord ID, age, social links (VK, Telegram, forum), avatar (GIF works) and back
 
 | Setting | Options |
 |---|---|
-| Theme | Dark, Light, Mint, Midnight. 6 more with [Premium](premium.md) |
+| Theme | Dark, Light, Mint, Midnight. 16 more with [Premium](premium.md) |
 | Language | Русский, українська, English. On first sign-in — your system language |
 | Layout | New or classic |
 | Density | Table row density |
+| Holiday decorations | New Year lights and snow, Halloween cobwebs and pumpkins: show or hide |
 | Premium | Nickname, avatar and profile cosmetics |
 
 Saved instantly, no button. Stored in your account — the same on every device. Doesn't affect anyone else.

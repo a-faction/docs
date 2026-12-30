@@ -34,7 +34,7 @@ icon: material/hand-coin-outline
 
 1. "Spend coins" → pick an item and quantity.
 2. Submit the purchase request.
-3. A leader approves — the coins are deducted.
+3. The coins are deducted right away. A leader approves the purchase; if it is rejected, the coins come back.
 
 </div>
 

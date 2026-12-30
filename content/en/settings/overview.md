@@ -14,7 +14,16 @@ icon: material/gauge
 - **Quick setup** — build the structure from a description of your community. See [First setup](../start/first-steps.md).
 - **General information** — the owner, the linked Discord server, its ID and connection state.
 
-## Transfer, freeze, delete a server, change Discord
+- **Server numbers** — how many people there are, who is online or away, which requests are waiting, and how many people each department has.
+
+## Rename or transfer a server
+
+The owner does it with the buttons in Overview:
+
+- **Rename** — the new name appears for members, in requests, reports and logs. Data stays in place.
+- **Transfer** — pick a member of this server. They become the owner and you stay as a regular member. Only the new owner can give the server back.
+
+## Freeze or delete a server, change Discord
 
 Not something you can do yourself. The platform admins do it: contact [support](../help/support.md).
 

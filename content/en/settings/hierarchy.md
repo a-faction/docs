@@ -9,14 +9,15 @@ icon: material/sort-variant
 !!! abstract "In short"
     - **Within a department:** the position higher in the department's list in Site settings → [Structure](structure.md) is senior.
     - **Across departments** members have no authority: the LSPD leader can't discipline FBI people.
-    - **Administration** is above all members; inside it, a department higher in the list outranks those below.
+    - **Administration** outranks the groups that report to it in Structure, and everyone further down that chain. Inside one administration group, a department higher in the list outranks those below.
 
 ## Rules
 
 - **Only on people below you.** Reprimand, immunity, coins, data, term, removal — not on senior or equal people, or people from another department.
-- **Nothing administrative on yourself.** You can't give yourself coins or remove your reprimand. Submitting a report, leave, request or changing your cosmetics is fine.
-- **You can only appoint below yourself.** Registration and data edits list only positions below yours in your department (administration also sees lower departments and all members).
+- **Nothing administrative on yourself.** You can't give yourself coins or remove your reprimand. Submitting a report, leave, request or changing your cosmetics is fine. One exception: the server owner can remove a position from themselves with the administrator actions in their profile.
+- **You can only appoint below yourself.** Registration and data edits list only positions below yours in your department (administration also sees lower departments of its group and everyone who reports to it).
 - **Several positions** — each one protects the person: to act on them you must outrank every position they hold. Positions on other servers don't count.
+- **Who reports to whom** is set in [Structure](structure.md), in the "Chart" view, field "Reports to".
 - **The owner and platform admins** are above everyone.
 - It applies in the bot too: `/reprimand`, `/coins`, `/demote`, `/shop` and the position choice in `/registration`.
 

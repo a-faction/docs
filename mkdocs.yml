@@ -91,7 +91,7 @@ nav:
       - "Настройка выговоров": settings/reprimands.md
       - "Настройка планировщика": settings/planner.md
       - "Уведомления и автоматизации": settings/notifications.md
-      - "Пресеты и названия": settings/presets.md
+      - "Шаблоны и названия": settings/presets.md
       - "Настройка словами": settings/ai-setup.md
   - Мой аккаунт:
       - account/index.md

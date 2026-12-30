@@ -8,7 +8,7 @@ icon: material/gavel
 
 !!! abstract "In short"
     - **Where:** Site settings → Reprimands.
-    - **Tabs:** "Types" and "Synchronisation".
+    - **Tabs:** "Penalty types" and "Discord link".
 
 ## Types
 
