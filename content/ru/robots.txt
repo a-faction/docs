@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docs.a-faction.xyz/sitemap.xml
+Sitemap: https://docs.a-faction.xyz/en/sitemap.xml
+Sitemap: https://docs.a-faction.xyz/uk/sitemap.xml
