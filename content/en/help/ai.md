@@ -52,7 +52,7 @@ Four periods: week, month, whole term, discipline. Below the text are the number
 |---|---|---|
 | "Wait N s before the next question" | Pause between questions | Wait |
 | "The AI is writing an answer — please wait" | The previous answer isn't done | Wait for it |
-| "The AI hit its request limit" | Limit reached | Try in a minute. If not — the daily limit resets at 10:00–11:00 UTC+3 |
+| "The AI hit its request limit" | The AI service is overloaded | Try again in a minute. Still no luck — [support](support.md) |
 | "The message is too long" | Over the limit | Shorten it |
 | "The message is empty" | Empty field | Type a question |
 | "Could not get the review" | Failure | Later |

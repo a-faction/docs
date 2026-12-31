@@ -46,7 +46,6 @@ In [Structure](structure.md) every administration position has a shield button t
 | | Reports | Approve and reject reports |
 | Administration | Registration | Add leadership |
 | | Removal | Remove leadership |
-| | Admin position | Change leadership positions |
 | Discord | Forms | Configure [Discord forms](../discord/discord-forms.md) |
 | | Webhooks | [Send messages from the bot](../discord/webhooks.md) |
 | Interviews | Interviews | Access to interviews and results |
@@ -57,7 +56,7 @@ In [Structure](structure.md) every administration position has a shield button t
 
 The bot checks the same permissions.
 
-**Permission audit** — in a person's profile you can see exactly what they're allowed to do.
+**Permission audit** — the shield icon "What this member can do" in a person's profile shows exactly what they're allowed to do.
 
 ## Troubleshooting { #troubleshooting }
 

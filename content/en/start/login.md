@@ -32,7 +32,8 @@ The **"Sessions"** section lists every device you're signed in on: device, addre
 
 - end one session — the button on its row;
 - **"Sign out"** — on this device;
-- **"Sign out everywhere"** — on all devices.
+- **"End the others"** — on every device except this one;
+- **"End all"** — where you haven't signed in for over a week.
 
 !!! warning "Signed in on someone else's computer?"
     Closing the tab isn't enough — end that session in "Sessions".

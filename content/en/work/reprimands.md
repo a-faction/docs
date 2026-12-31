@@ -7,7 +7,7 @@ icon: material/gavel
 <p class="af-lead" markdown>Reprimands no longer live in someone's memory: each has an author, a date and a reason, and once the limit is hit the system escalates on its own.</p>
 
 !!! abstract "In short"
-    - **Where to give:** [member profile](profile.md) → actions → reprimand, or `/reprimand @member` in Discord.
+    - **Where to give:** [member profile](profile.md) → "+" on the reprimand card, or `/reprimand @member` in Discord.
     - **Permissions:** one per type: "Strict", "Verbal", "Ministry", "Immunity".
     - **On whom:** only people [below you in rank](../settings/hierarchy.md).
     - **Settings:** Site settings → [Reprimands](../settings/reprimands.md).
@@ -29,8 +29,8 @@ Names and the set of types may differ — admins change them.
 <div class="af-steps" markdown>
 
 1. Open the person's profile.
-2. Actions → give a reprimand → pick the type and enter a reason.
-3. Confirm.
+2. Press **"+"** on the card of the reprimand you need and enter a reason.
+3. Press **"Issue"**.
 
 </div>
 
@@ -38,7 +38,7 @@ The reprimand goes to the log and the history, and a message goes to the unit's 
 
 ## Limit and escalation
 
-- **Limit** — how many reprimands of one type a person may have. The panel warns when it's reached.
+- **Limit** — how many reprimands of one type a person may have. The panel warns when it's reached, and the bot reminds about 24 hours to remove at least one. A-Faction never removes anyone from a position by itself — leadership decides.
 - **Escalation** — e.g. 3 verbal turn into 1 strict automatically. No manual counting.
 
 ## Immunity
@@ -47,7 +47,7 @@ Given in the profile. The person can use it to remove a reprimand. Some types ca
 
 ## Remove one
 
-- A leader — in the profile, with the same action.
+- A leader — in the profile, with "−" on the same card.
 - The person — through an [appeal](appeals.md) or immunity.
 
 ## Troubleshooting { #troubleshooting }

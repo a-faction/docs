@@ -20,6 +20,9 @@ icon: material/slash-forward-box
 | `/ping` | Check that the bot responds | — |
 | `/help` | Command list | — |
 | `/xo` | Tic-tac-toe with the bot | — |
+| `/giveaway` | Start a giveaway: number of winners, prizes, deadline (`2h`, `3d` or a date), roles that can join | Discord server administrator |
+| `/giveaway_end` | End a giveaway early | Discord server administrator |
+| `/giveaway_reroll` | Pick other winners | Discord server administrator |
 
 Plus your server's own commands from [Discord forms](discord-forms.md): `/a_name` and `/d_name` (give and remove a role), role lists, auto-replies.
 

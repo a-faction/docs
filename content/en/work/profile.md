@@ -23,8 +23,8 @@ icon: material/card-account-details-outline
 
 ## Tabs
 
-- **"Leader history"** (for leadership — **"Administrator history"**) — one timeline by date: reprimands, leaves, term changes, coins, reports. Each entry is a sentence: "Administrator John gave a strict reprimand. Reason: …".
-- **"Archive"** — past positions.
+- **"Recent actions"** — one timeline by date: reprimands, leaves, term changes, coins, reports. Each entry is a sentence: "Administrator John gave a strict reprimand. Reason: …".
+- **"Archive"** — past positions (leadership profiles don't have this tab).
 
 ## Profile header icons
 
@@ -37,14 +37,16 @@ icon: material/card-account-details-outline
 
 ## Leadership actions { #actions }
 
+"Edit data" and "Remove from position" are in the **"Administrator actions"** menu. Reprimands, immunity and coins are buttons on the profile cards.
+
 | Action | What it does | Permission |
 |---|---|---|
-| Reprimand | Give or remove — [details](reprimands.md) | Strict / Verbal / Ministry |
-| Immunity | Give or remove protection from reprimands | Immunity |
-| Coins | Add or deduct | Coins |
-| Edit the data | Nickname, contacts, age | Data |
-| Change unit/position, add a position | Transfer within the server | Faction/position (for leadership — Admin position) |
-| Change the term | Move the position end date (up to 365 days at a time); leave days are counted | Term |
+| Reprimand | "+" or "−" on the reprimand card — [details](reprimands.md) | Strict / Verbal / Ministry |
+| Immunity | "+" or "−" on the card. Immunity is spent to remove a reprimand | Immunity |
+| Coins | "+" next to the balance; use a negative number to deduct | Coins |
+| "Edit data" → "Profile" | Nickname, contacts, age | Data |
+| "Edit data" → "Position" | Transfer within the server or a second position | Faction/position |
+| "Edit data" → "Term" | Move the position end date (up to 365 days at a time); leave days are counted | Term |
 | Remove from position | Removes Discord roles, moves to the archive. A reason is required | Deletion (for leadership — Removal) |
 
 Platform admins only: achievements, Premium, account blocking.
